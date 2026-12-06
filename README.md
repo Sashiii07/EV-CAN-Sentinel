@@ -40,3 +40,7 @@ streamlit run streamlit_app/app.py
 ```bash
 mysql -u root -p < database/schema.sql
 ```
+
+
+Authour
+Sashi Vardhini  lingam
