@@ -41,9 +41,8 @@ streamlit run streamlit_app/app.py
 mysql -u root -p < database/schema.sql
 ```
 ### URL 
-```bash
+
 https://ev-can-sentinel.ai.studio/
-```bash
 
 ### Authour
 ```bash
