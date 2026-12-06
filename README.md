@@ -46,5 +46,4 @@ https://ev-can-sentinel.ai.studio/
 
 ### Authour
 ```bash
-Sashi Vardhini  lingam
-```bash
+Sashi Vardhini lingam
