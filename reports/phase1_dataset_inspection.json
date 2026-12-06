@@ -1,0 +1,12 @@
+{
+  "inspected_at_utc": "2026-12-06T11:15:02.208527+00:00",
+  "raw_directory": "datasets/raw",
+  "files_found": 0,
+  "dataset_available": false,
+  "official_dataset_url": "https://ocslab.hksecurity.net/Dataset/CAN-intrusion-dataset",
+  "files": [],
+  "notes": [
+    "No .csv or .txt capture files found inside 'datasets/raw'.",
+    "Download the official HCRL Car-Hacking Dataset from https://ocslab.hksecurity.net/Dataset/CAN-intrusion-dataset and place DoS_dataset.csv, Fuzzy_dataset.csv, gear_dataset.csv, RPM_dataset.csv, and normal_run_data.txt in datasets/raw/."
+  ]
+}

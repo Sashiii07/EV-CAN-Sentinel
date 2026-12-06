@@ -1,0 +1,6 @@
+{
+  "name": "EV-CAN Sentinel",
+  "description": "Hybrid machine learning intrusion detection and explainable security monitoring framework for Electric Vehicle CAN Bus networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
